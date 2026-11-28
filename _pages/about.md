@@ -33,7 +33,7 @@ Please look through my [Google Scholar](https://scholar.google.com.hk/citations?
 
 # 💻 Internships
 
-- *2026.05 - 2026.10*: Alibaba, Token Foundary
+- *2026.05 - 2026.10*: Alibaba, [Token Foundary](https://careers-tongyi.alibaba.com/home?lang=zh)
 
   Responsible for Agentic & Harness Optimization: (1) Harness-Enhanced Environment Scaling for General Agent; (2) Black-box Harness RL for Async Efficiency and Harness Engineer Optimization for Cost Efficiency
 
