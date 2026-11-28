@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently a fourth-year PhD Student in the College of Computer Science and Technology at Zhejiang University, under the supervision of [Prof. Fei Wu](https://scholar.google.com/citations?hl=zh-CN&user=XJLn4MYAAAAJ) in the DCD (Digital media Computing & Design) Lab. During my PhD journey, I am also fortunate to collaborate with [Prof. Li Shen](https://scholar.google.com.hk/citations?hl=en&user=yVhgENIAAAAJ) from Sun Yat-sen University and [Zhengyu Chen](https://scholar.google.com.hk/citations?user=PqrvpbkAAAAJ&hl=en&oi=ao) from Meituan remotely.
+I am currently a fifth-year PhD Student in the College of Computer Science and Technology at Zhejiang University, under the supervision of [Prof. Fei Wu](https://scholar.google.com/citations?hl=zh-CN&user=XJLn4MYAAAAJ) in the DCD (Digital media Computing & Design) Lab. During my PhD journey, I am also fortunate to collaborate with [Prof. Li Shen](https://scholar.google.com.hk/citations?hl=en&user=yVhgENIAAAAJ) from Sun Yat-sen University and [Zhengyu Chen](https://scholar.google.com.hk/citations?user=PqrvpbkAAAAJ&hl=en&oi=ao) from Meituan remotely.
 
 My research interests include:
 - **Agentic Environment Construction and Agentic RL** for long-horizon complex interaction scenarios (e.g. Code Agent and General Agent);
