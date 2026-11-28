@@ -20,9 +20,8 @@ redirect_from:
 I am currently a fourth-year PhD Student in the College of Computer Science and Technology at Zhejiang University, under the supervision of [Prof. Fei Wu](https://scholar.google.com/citations?hl=zh-CN&user=XJLn4MYAAAAJ) in the DCD (Digital media Computing & Design) Lab. During my PhD journey, I am also fortunate to collaborate with [Prof. Li Shen](https://scholar.google.com.hk/citations?hl=en&user=yVhgENIAAAAJ) from Sun Yat-sen University and [Zhengyu Chen](https://scholar.google.com.hk/citations?user=PqrvpbkAAAAJ&hl=en&oi=ao) from Meituan remotely.
 
 My research interests include:
-- **Agentic RL** for complex interaction scenarios (e.g. Tool Use, DeepResearch, Code Agent);
-- **LLM Reasoning**, especially for real-world open-domain unverifiable scenarios; 
-- **Trustworthiness**, including models' generalization, safety, hallucination and so on.
+- **Agentic Environment Construction and Agentic RL** for long-horizon complex interaction scenarios (e.g. Code Agent and General Agent);
+- **Model Trustworthiness**, including models' generalization, safety, hallucination and so on.
 
 ★★★ Feel free to reach out to me for academic discussions and collaborations!
 
@@ -34,9 +33,10 @@ Please look through my [Google Scholar](https://scholar.google.com.hk/citations?
 
 # 💻 Internships
 
-- *2026.05 - Now*: Alibaba, Tongyi Lab
+- *2026.05 - 2026.10*: Alibaba, Token Foundary
 
-  Responsible for Self-Evolving Agent(Work in Process)
+  Responsible for Agentic & Harness Optimization: (1) Harness-Enhanced Environment Scaling for General Agent; (2) Black-box Harness RL for Async Efficiency and Harness Engineer Optimization for Cost Efficiency
+
 
 - *2025.08 - 2026.03*: Meituan, [LongCat Team](https://github.com/meituan-longcat)
 
